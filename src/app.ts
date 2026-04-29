@@ -246,7 +246,7 @@ class MemoryGame {
     if (card1.icon === card2.icon) {
       this.handleMatch(card1, card2);
     } else {
-      setTimeout(() => this.unflipCards(), 1000);
+      setTimeout(() => this.unflipCards(), 1500);
     }
   }
 

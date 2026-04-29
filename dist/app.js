@@ -180,7 +180,7 @@ var MemoryGame = /** @class */ (function () {
             this.handleMatch(card1, card2);
         }
         else {
-            setTimeout(function () { return _this.unflipCards(); }, 1000);
+            setTimeout(function () { return _this.unflipCards(); }, 1500);
         }
     };
     MemoryGame.prototype.handleMatch = function (card1, card2) {
