@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>记忆翻牌游戏</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="game-container">
+    <header class="game-header">
+      <h1>记忆翻牌游戏</h1>
+      <div class="game-controls">
+        <div class="control-group">
+          <label for="difficulty">难度：</label>
+          <select id="difficulty">
+            <option value="4x4">4×4 (简单)</option>
+            <option value="6x6">6×6 (困难)</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="theme">主题：</label>
+          <select id="theme">
+            <option value="light">浅色</option>
+            <option value="dark">深色</option>
+            <option value="ocean">海洋</option>
+            <option value="forest">森林</option>
+          </select>
+        </div>
+        <button id="restart-btn" class="btn">重新开始</button>
+      </div>
+    </header>
+
+    <div class="game-stats">
+      <div class="stat-item">
+        <span class="stat-label">步数：</span>
+        <span id="moves" class="stat-value">0</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">时间：</span>
+        <span id="timer" class="stat-value">00:00</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">配对：</span>
+        <span id="pairs" class="stat-value">0/8</span>
+      </div>
+    </div>
+
+    <div class="best-scores">
+      <div class="score-item">
+        <span class="score-label">最佳时间：</span>
+        <span id="best-time" class="score-value">--:--</span>
+      </div>
+      <div class="score-item">
+        <span class="score-label">最少步数：</span>
+        <span id="best-moves" class="score-value">--</span>
+      </div>
+    </div>
+
+    <div class="game-board" id="game-board"></div>
+
+    <div class="victory-modal" id="victory-modal">
+      <div class="modal-content">
+        <h2>🎉 恭喜你赢了！</h2>
+        <div class="stars" id="stars-display">⭐⭐⭐</div>
+        <div class="final-stats">
+          <p>步数：<span id="final-moves">0</span></p>
+          <p>时间：<span id="final-time">00:00</span></p>
+        </div>
+        <button id="play-again-btn" class="btn">再玩一次</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="dist/app.js"></script>
+</body>
+</html>
